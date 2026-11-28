@@ -1,10 +1,10 @@
-package com.example._2iocdi;
+package org.example.ioc_di;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ApplicationTests {
+class IocDiApplicationTests {
 
     @Test
     void contextLoads() {
